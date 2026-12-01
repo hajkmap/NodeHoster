@@ -10,13 +10,13 @@ I wanted to provide a way to host a NodeJS application on Windows server, withou
 
 ## .NET Version and Visual Studio
 
-Supported by .Net 9.0 and Visual Studio 2022 (17.13.3)
+Supported by .NET 10.0 and Visual Studio 2026 (18.11.1)
 
 ## Tested with
 
-[nodejs v22.14.0](https://nodejs.org/en)
+[nodejs v24.22.3](https://nodejs.org/en)
 
-[ASP.NET Core Runtime 9.0.3](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) (Hosting Bundle)
+[ASP.NET Core Runtime 10.0.15](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) (Hosting Bundle)
 
 ## Application structure
 
